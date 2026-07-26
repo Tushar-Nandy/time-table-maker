@@ -64,6 +64,10 @@ const teachers = [
     name: "Sayli Ma'am"
   },
   {
+    id:17,
+    name:"Suraiya Ma'am"
+  },
+  {
     id: 20,
     name: ""
   }
