@@ -25,7 +25,7 @@ const students = {
         "Saumya",
         "Swaroop",
         "Aditya",
-        "Vihan Patel",
+        "Khushi Pandey",
         "Hasnain",
         "Kartik",
         "Abdul",
@@ -34,7 +34,9 @@ const students = {
         "Ansh",
         "Pratyasha",
         "Rinku",
-        "Yash"
+        "Yash",
+        'Arpit Rao',
+        'Ayushi Jha'
     ]
 };
 
